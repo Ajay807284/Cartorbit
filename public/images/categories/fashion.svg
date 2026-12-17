@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg-fashion" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow-fashion" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.48"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" rx="24" fill="url(#bg-fashion)"/>
+  <rect width="640" height="400" rx="24" fill="url(#glow-fashion)"/>
+  <ellipse cx="320" cy="200" rx="210" ry="90" transform="rotate(-14 320 200)" stroke="#EC4899" stroke-opacity="0.45" stroke-width="2"/>
+  <ellipse cx="320" cy="200" rx="165" ry="65" transform="rotate(18 320 200)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <circle cx="320" cy="200" r="64" fill="#EC4899" fill-opacity="0.16" stroke="#8B5CF6" stroke-width="2"/>
+  <circle cx="495" cy="145" r="10" fill="#8B5CF6"/>
+  <circle cx="155" cy="255" r="8" fill="#EC4899"/>
+</svg>

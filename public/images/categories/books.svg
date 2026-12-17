@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg-books" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow-books" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.48"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" rx="24" fill="url(#bg-books)"/>
+  <rect width="640" height="400" rx="24" fill="url(#glow-books)"/>
+  <ellipse cx="320" cy="200" rx="210" ry="90" transform="rotate(-14 320 200)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="2"/>
+  <ellipse cx="320" cy="200" rx="165" ry="65" transform="rotate(18 320 200)" stroke="#6366F1" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <circle cx="320" cy="200" r="64" fill="#8B5CF6" fill-opacity="0.16" stroke="#6366F1" stroke-width="2"/>
+  <circle cx="495" cy="145" r="10" fill="#6366F1"/>
+  <circle cx="155" cy="255" r="8" fill="#8B5CF6"/>
+</svg>

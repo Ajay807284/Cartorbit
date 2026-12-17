@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg-tablets" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#32166D"/>
+      <stop offset="55%" stop-color="#6C3BCE"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="glow-tablets" cx="65%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FFD84D" stop-opacity="0.52"/>
+      <stop offset="60%" stop-color="#FFD84D" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#32166D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" rx="28" fill="url(#bg-tablets)"/>
+  <rect width="640" height="400" rx="28" fill="url(#glow-tablets)"/>
+  <ellipse cx="320" cy="200" rx="215" ry="92" transform="rotate(-14 320 200)" stroke="#FFD84D" stroke-opacity="0.48" stroke-width="2"/>
+  <ellipse cx="320" cy="200" rx="170" ry="68" transform="rotate(18 320 200)" stroke="#FFF2B8" stroke-opacity="0.42" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <circle cx="320" cy="200" r="66" fill="#FFD84D" fill-opacity="0.16" stroke="#FFD84D" stroke-width="2"/>
+  <circle cx="495" cy="145" r="10" fill="#FFD84D"/>
+  <circle cx="155" cy="255" r="8" fill="#FFF2B8"/>
+</svg>
